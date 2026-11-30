@@ -1,0 +1,13 @@
+/.venv/
+/.cache/
+/checkpoints/
+/data/
+/results/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.tar.gz
+__pycache__/
+*.py[cod]
+*.egg-info/
